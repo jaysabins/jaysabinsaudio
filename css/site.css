@@ -208,11 +208,9 @@ span.clip-play{opacity:.35;cursor:default}
   .has-menu nav a{font:300 24px/1.2 var(--title);padding:16px 28px}
   .has-menu nav a+a{border-top:1px solid var(--line)}
   .has-menu nav a:last-child,.has-menu nav a:has(+ .nav-cta){border-bottom:1px solid var(--line)}
-  .has-menu nav a::after{content:" /";color:var(--accent)}
   .has-menu nav a:focus-visible{outline-offset:-2px;box-shadow:none}
   .has-menu nav{align-items:stretch}
   .has-menu nav a.nav-cta{margin:24px 28px 0;padding:12px 16px;border:1px solid var(--accent);border-radius:var(--radius-sm);font:600 18px/1.2 var(--body);text-align:center}
-  .has-menu nav a.nav-cta::after{content:none}
   .has-menu nav a.nav-cta:focus-visible{outline-offset:3px}
   .game-title,.page-title{font-size:38px}
   .books{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
