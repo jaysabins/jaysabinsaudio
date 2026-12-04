@@ -31,21 +31,21 @@ Personal portfolio for Jay Sabins, game sound designer. A static home page with 
 
 1. Header (not sticky): "Jay Sabins" with "Sound Designer / Game Developer" underneath, smaller and lighter; anchors Work · Tech · About, then an outlined "Get in touch" button (to `#contact`) at the far right; in the phone menu it sits under the links.
 2. Reel, directly under the header: 16:9 panel with a large play button in the accent. It is the first thing a visitor can press. The YouTube/Vimeo embed loads on click.
-3. `Games/`: 16:9 key-art cards, newest first: title, role · studio · year, platform chips. Each whole card links to its game page and tilts slightly toward the pointer (mouse only, off with reduced motion).
-4. `Tech/`: flat cards: title, context, description, result line, stack chips, link.
-5. `About/`: bio, three disciplines, mono tools line, résumé PDF link.
-6. `Contact/`: form plus selectable email, LinkedIn, GitHub.
+3. `Games`: 16:9 key-art cards, newest first: title, role · studio · year, platform chips. Each whole card links to its game page and tilts slightly toward the pointer (mouse only, off with reduced motion).
+4. `Tech`: flat cards: title, context, description, result line, stack chips, link.
+5. `About`: bio, three disciplines, mono tools line, résumé PDF link.
+6. `Contact`: form plus selectable email, LinkedIn, GitHub.
 7. Footer: © year, one link to sabinssound.com.
 
-Game page: back link, key-art banner, title, role · studio · year, then `Clips/`: one card per area of the game Jay worked on (`GAMES[].videos`, each `{ title, url, desc }`), embed loaded on click. Empty `videos` shows placeholder tiles; then newer/older links.
+Game page: back link, key-art banner, title, role · studio · year, then `Clips`: one card per area of the game Jay worked on (`GAMES[].videos`, each `{ title, url, desc }`), embed loaded on click. Empty `videos` shows placeholder tiles; then newer/older links.
 
-No hero headline or tagline: Jay dropped "Sound for games people play." Section headings are one word plus an accent slash.
+No hero headline or tagline: Jay dropped "Sound for games people play." Section headings are one word, no slash.
 
 ## Design system
 
 - Direction "6A" (Oct 2026): flat, dark, single theme. Tokens in `css/tokens.css`.
 - Type: Outfit everywhere (300 for big headings, 600 for names and card titles, 400–500 for small data such as context lines and chips).
-- Colors: `--bg #0d1117`, `--surface #151b23`, `--line #34383e`, one accent `--accent #3fc48a` for the play button, heading slashes, primary button, focus rings, and links.
+- Colors: `--bg #0d1117`, `--surface #151b23`, `--line #34383e`, one accent `--accent #3fc48a` for the play button, primary button, focus rings, and links.
 - Flat: hairline borders, 8px radii, no drop shadows, no gradients. The one exception is a neon glow on accent-colored items, set by `--glow` (0 = off) via `--glow-box` / `--glow-text`.
 
 ## Quality bar
