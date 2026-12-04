@@ -28,7 +28,7 @@
     ["Ubuntu Mono", "400;700"],
   ];
   const weights = Object.fromEntries([...sans, ...monos]);
-  const loaded = new Set(["Outfit", "Chakra Petch"]);
+  const loaded = new Set(["Outfit"]);
   const loadFont = (f) => {
     if (loaded.has(f) || !weights[f]) return;
     loaded.add(f);
